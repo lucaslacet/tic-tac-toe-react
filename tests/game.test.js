@@ -35,3 +35,14 @@ test('bloqueia jogadas depois de vitória ou empate', () => {
   assert.equal(playTurn(won, 5), won);
   assert.equal(playTurn(draw, 8), draw);
 });
+test('novo estado limpa partidas em andamento, vitórias e empates', () => {
+  const active = playTurn(createInitialGame(), 0);
+  const won = { squares: ['X','X','X','O','O',null,null,null,null], currentPlayer: 'O' };
+  const draw = { squares: ['X','O','X','X','O','O','O','X','X'], currentPlayer: 'O' };
+  for (const priorGame of [active, won, draw]) {
+    const freshGame = createInitialGame();
+    assert.deepEqual(freshGame.squares, Array(9).fill(null));
+    assert.equal(freshGame.currentPlayer, 'X');
+    assert.notEqual(freshGame, priorGame);
+  }
+});

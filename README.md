@@ -27,7 +27,7 @@ React, JavaScript, JSX, Vite e CSS puro.
 ```text
 src/
 ├── components/
-│   ├── Board/ (Board.jsx, Board.css)
+│   ├── Board/ (Board.jsx, Board.css, game.js)
 │   └── Square/ (Square.jsx, Square.css)
 ├── App.jsx
 ├── App.css
