@@ -58,4 +58,4 @@ npm run build
 
 ## Captura de tela
 
-Não incluída: o navegador disponível neste ambiente não conseguiu acessar os servidores locais para capturar a interface.
+![Partida de Jogo da Velha com a linha vencedora destacada](./screenshot.png)
